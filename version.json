@@ -3,12 +3,12 @@
   "versionName": "1.0",
   "apkUrl": "https://github.com/muratozmenler/Maas-Hesaplama/releases/latest/download/app-release.apk",
   "releaseNotes": "2026 güncel ücret ve vergi parametreleri yüklendi.",
-  "parametreVersiyonu": 1,
+  "parametreVersiyonu": 2,
 
   "asgariUcretBrut": "33030.00",
   "asgariUcretNet": "28075.50",
 
-  "vasitaBirimFiyat": "26.0713",
+  "vasitaBirimFiyat": "20",
   "vardiyaBirimFiyat": "15.0",
   "altiKrqBirimFiyat": "250.0",
   "seyyarBirimFiyat": "12.5",
