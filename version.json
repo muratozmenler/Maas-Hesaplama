@@ -2,17 +2,24 @@
   "latestVersionCode": 1,
   "versionName": "1.0",
   "apkUrl": "https://github.com/muratozmenler/Maas-Hesaplama/releases/latest/download/app-release.apk",
-  "releaseNotes": "İlk sürüm yayınlandı."
+  "releaseNotes": "2026 güncel ücret ve vergi parametreleri yüklendi.",
   "parametreVersiyonu": 1,
+
   "asgariUcretBrut": "33030.00",
   "asgariUcretNet": "28075.50",
-  "vasitaUcreti": "26.0713",
-  "vardiyaSaatiUcreti": "15.0",
-  "altiKirkBesUcreti": "250.0",
-  "seyyarGorevUcreti": "12.5",
-  "dilim1Siniri": "190000",
-  "dilim2Siniri": "400000",
-  "dilim3Siniri": "1500000",
-  "dilim4Siniri": "5300000",
-  "dilim5Siniri": "5300000"
+
+  "vasitaBirimFiyat": "26.0713",
+  "vardiyaBirimFiyat": "15.0",
+  "altiKrqBirimFiyat": "250.0",
+  "seyyarBirimFiyat": "12.5",
+
+  "sgkOrani": "14.0",
+  "issizlikOrani": "1.0",
+  "damgaOrani": "0.759",
+
+  "dilim1Limit": "190000",
+  "dilim2Limit": "400000",
+  "dilim3Limit": "1500000",
+  "dilim4Limit": "5300000",
+  "dilim5Limit": "5300000"
 }
