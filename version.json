@@ -8,14 +8,14 @@
   "asgariUcretBrut": "33030.00",
   "asgariUcretNet": "28075.50",
 
-  "vasitaBirimFiyat": "20",
-  "vardiyaBirimFiyat": "15.0",
-  "altiKrqBirimFiyat": "250.0",
-  "seyyarBirimFiyat": "12.5",
+  "vasitaBirimFiyat": "92.0",
+  "vardiyaBirimFiyat": "98.67",
+  "altiKrqBirimFiyat": "1944.57",
+  "seyyarBirimFiyat": "40.0",
 
   "sgkOrani": "14.0",
   "issizlikOrani": "1.0",
-  "damgaOrani": "0.759",
+  "damgaOrani": "0.00759",
 
   "dilim1Limit": "190000",
   "dilim2Limit": "400000",
